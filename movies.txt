@@ -1,0 +1,11 @@
+3 Idiots|Bollywood|180
+Jawan|Bollywood|220
+Pushpa|Bollywood|200
+Animal|Bollywood|250
+Dangal|Bollywood|180
+Pathaan|Bollywood|220
+Avengers|Hollywood|300
+Interstellar|Hollywood|250
+Inception|Hollywood|220
+Titanic|Hollywood|200
+tumbbad|bollywood|250
